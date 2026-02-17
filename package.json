@@ -1,0 +1,23 @@
+{
+  "name": "parse-channel-tg",
+  "version": "1.0.0",
+  "description": "Telegram channel parser + AI profile analyzer",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "telegram": "^2.26.22",
+    "input": "^1.0.1",
+    "@anthropic-ai/sdk": "^0.74.0",
+    "dotenv": "^16.4.7",
+    "commander": "^13.1.0",
+    "big-integer": "^1.6.52"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0"
+  }
+}
